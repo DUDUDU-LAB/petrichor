@@ -1,0 +1,79 @@
+# ========== 操作系统生成的文件 ==========
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.tmp
+*.temp
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# ========== 编辑器 / IDE ==========
+.idea/
+*.iml
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+!.vscode/*.code-snippets
+.history/
+.project
+.classpath
+.settings/
+.metadata/
+*.swp
+*.swo
+
+# ========== 依赖目录 ==========
+node_modules/
+bower_components/
+vendor/
+.venv/
+venv/
+env/
+ENV/
+
+# ========== 构建产物 / 缓存 ==========
+build/
+dist/
+out/
+target/
+*.o
+*.obj
+*.class
+*.py[cod]
+*$py.class
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+.tox/
+.cache/
+.pnpm-debug.log*
+
+# ========== 日志 ==========
+*.log
+logs/
+
+# ========== 环境变量 / 密钥（保留 .env.example 作为模板） ==========
+.env
+.env.*
+!.env.example
+
+# ========== 其他 ==========
+.venv/
+coverage/
+*.orig
+*.rej
+.DS_Store
